@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sisu Home | Premium Residential Solar & Energy Storage</title>
+  <meta name="description"
+    content="Lower your energy costs. Take control of your power. Sisu Home provides premium residential solar, battery storage, and future-ready integration.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Outfit:wght@500;700;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <sisu-header></sisu-header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero scroll-animate">
+      <img src="assets/hero.png" alt="Sleek modern home with solar panels" class="hero-bg"
+        onerror="this.src='https://images.unsplash.com/photo-1613946069412-38f7f1ff0b65?auto=format&fit=crop&q=80&w=2070'">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="animate-fade-in delay-100">Lower Your Energy Costs.<br><span class="text-primary">Take Control of
+            Your Power.</span></h1>
+        <p class="lead animate-fade-in delay-200">The modern approach to energy independence. Seamless solar
+          integration, intelligent battery backup, and future-forward design.</p>
+        <div class="hero-buttons animate-fade-in delay-300">
+          <button class="btn btn-gradient" onclick="openConsultModal()">Schedule Your Consultation</button>
+          <a href="solar.html#estimator-section" class="btn btn-secondary">Calculate Estimate Instantly</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Sisu -->
+    <section class="section section-bg-darker scroll-animate" id="why-sisu">
+      <div class="container">
+        <div class="text-center mb-12" style="max-width: 800px; margin: 0 auto; margin-bottom: var(--space-12);">
+          <h2 class="mb-4">Engineered for Excellence</h2>
+          <p class="text-secondary" style="font-size: 1.125rem;">We execute every installation with precision. Sisu
+            represents resilience and control—delivering dependable systems, not high-pressure sales.</p>
+        </div>
+
+        <div class="grid grid-cols-4">
+          <div class="card">
+            <div class="card-icon">
+              <!-- Grid Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+            </div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Structured Process</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">From initial design to final activation, our systemic
+              approach guarantees predictability and peace of mind.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">
+              <!-- Layers Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Uncompromising Quality Standards</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">Strict guidelines and premium materials ensure every
+              home meets our rigorous quality standards.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">
+              <!-- Search Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Transparent Tracking</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">Stay informed throughout your project with clear
+              milestones and dedicated support communication.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">
+              <!-- Shield Icon -->
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Built for Reliability</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">We design systems engineered to last decades,
+              delivering silent, consistent strength year after year.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section scroll-animate" id="how-it-works">
+      <div class="container">
+        <h2 class="text-center mb-12" style="margin-bottom: var(--space-12);">The Sisu Process</h2>
+        <div class="grid grid-cols-4" style="gap: var(--space-4);">
+          <!-- Step 1 -->
+          <div
+            style="position: relative; padding: var(--space-6); background: rgba(255,255,255,0.02); border-radius: var(--radius-lg); border-top: 2px solid var(--color-primary);">
+            <div
+              style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2);">
+              STEP 01</div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Consultation</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">A zero-pressure virtual assessment of your energy
+              needs and savings potential.</p>
+          </div>
+          <!-- Step 2 -->
+          <div
+            style="position: relative; padding: var(--space-6); background: rgba(255,255,255,0.02); border-radius: var(--radius-lg); border-top: 2px solid var(--color-primary);">
+            <div
+              style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2);">
+              STEP 02</div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Design & Planning</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">Custom architectural integration and system layout
+              customized for your exact roof specs.</p>
+          </div>
+          <!-- Step 3 -->
+          <div
+            style="position: relative; padding: var(--space-6); background: rgba(255,255,255,0.02); border-radius: var(--radius-lg); border-top: 2px solid var(--color-primary);">
+            <div
+              style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2);">
+              STEP 03</div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Installation</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">Clean, efficient execution by certified professionals
+              respecting your home and schedule.</p>
+          </div>
+          <!-- Step 4 -->
+          <div
+            style="position: relative; padding: var(--space-6); background: rgba(255,255,255,0.02); border-radius: var(--radius-lg); border-top: 2px solid var(--color-primary);">
+            <div
+              style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: var(--space-2);">
+              STEP 04</div>
+            <h3 class="mb-2" style="font-size: 1.25rem;">Activation</h3>
+            <p class="text-secondary" style="font-size: 0.875rem;">System monitoring initialization and final hand-off
+              ensuring total control is yours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Energy Control -->
+    <section class="section section-bg-darker scroll-animate">
+      <div class="container">
+        <div class="grid grid-cols-2" style="align-items: center;">
+          <div>
+            <h2 class="mb-6">The Future-Ready Home</h2>
+            <p class="text-secondary mb-6" style="font-size: 1.125rem;">Beyond simple panels, Sisu constructs a complete
+              ecosystem of energy generation, storage, and intelligent distribution.</p>
+            <div class="border-l-accent mb-6"
+              style="background: rgba(224, 102, 55, 0.05); border-radius: 0 var(--radius-md) var(--radius-md) 0; padding-top: var(--space-2); padding-bottom: var(--space-2);">
+              <span class="text-accent"
+                style="font-weight: var(--font-weight-bold); text-transform: uppercase; font-size: 0.875rem; letter-spacing: 0.05em;">Important
+                Highlight</span>
+              <p style="font-size: 0.875rem; margin-top: 0.25rem;">Our systems are inherently designed for eventual
+                smart-home integration, ensuring you're future-proofed from day one.</p>
+            </div>
+            <ul style="list-style: none; padding: 0; margin-bottom: var(--space-6);">
+              <li class="mb-4" style="display: flex; gap: var(--space-3); align-items: flex-start;">
+                <div style="color: var(--color-primary); margin-top: 4px;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Sleek Solar Arrays</h4>
+                  <p class="text-secondary" style="font-size: 0.875rem;">Optically brilliant, low-profile panels that
+                    harvest maximum energy while maintaining home aesthetics.</p>
+                </div>
+              </li>
+              <li class="mb-4" style="display: flex; gap: var(--space-3); align-items: flex-start;">
+                <div style="color: var(--color-primary); margin-top: 4px;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <h4 style="margin-bottom: 0.25rem;">Intelligent Storage</h4>
+                  <p class="text-secondary" style="font-size: 0.875rem;">Instantaneous backup batteries that isolate
+                    your home during outages automatically.</p>
+                </div>
+              </li>
+            </ul>
+            <a href="storage.html" class="btn btn-secondary">Learn About Storage</a>
+          </div>
+          <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);">
+            <img src="assets/solar.png" alt="Close up of black solar panels" style="width: 100%;"
+              onerror="this.src='https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&q=80&w=1000'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof Placeholder -->
+    <section class="section scroll-animate">
+      <div class="container text-center">
+        <h2 class="mb-12">Trusted Resilience</h2>
+        <div class="grid grid-cols-3">
+          <div class="card">
+            <h3 style="font-size: 3rem; color: var(--color-primary); margin-bottom: var(--space-2);">100%</h3>
+            <p class="text-secondary">Project completion and successful grid activation record.</p>
+          </div>
+          <div class="card">
+            <h3 style="font-size: 3rem; color: var(--color-primary); margin-bottom: var(--space-2);">25 Yr</h3>
+            <p class="text-secondary">Comprehensive system and long-term performance warranties.</p>
+          </div>
+          <div class="card">
+            <h3 style="font-size: 3rem; color: var(--color-primary); margin-bottom: var(--space-2);">24/7</h3>
+            <p class="text-secondary">Comprehensive system monitoring from your smart phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section section-bg-darker scroll-animate"
+      style="background: linear-gradient(180deg, var(--color-bg) 0%, rgba(0, 170, 233, 0.1) 100%);">
+      <div class="container text-center" style="max-width: 600px;">
+        <h2 class="mb-4">Ready for Independence?</h2>
+        <p class="text-secondary mb-8 text-lg">Speak with our system architects on a zero-pressure virtual call. We'll
+          map out your exact cost offset and system design.</p>
+        <button class="btn btn-gradient" style="font-size: 1.125rem; padding: var(--space-4) var(--space-8);"
+          onclick="openConsultModal()">Schedule Your Consultation</button>
+      </div>
+    </section>
+  </main>
+
+  <sisu-footer></sisu-footer>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

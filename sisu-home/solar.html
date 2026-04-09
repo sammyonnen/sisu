@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar Installation | Sisu Home</title>
+  <meta name="description" content="Discover how solar panels offset energy usage, save money, and grant you energy independence with Sisu Home's structured installations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <sisu-header></sisu-header>
+
+  <main style="padding-top: var(--space-16);">
+    <!-- Header -->
+    <section class="section scroll-animate" style="padding-top: var(--space-8);">
+      <div class="container">
+        <div class="grid grid-cols-2" style="align-items: center; gap: var(--space-12);">
+          <div>
+            <h1 class="mb-6">Systematic Solar <br><span class="text-primary">Integration</span></h1>
+            <p class="text-secondary mb-6" style="font-size: 1.125rem;">Transform your roof into a high-performance asset. By offsetting grid reliance, you secure immediate savings and long-term energy control.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('estimator-section').scrollIntoView({behavior: 'smooth'})">Calculate Your Savings</button>
+          </div>
+          <div>
+            <img src="assets/solar.png" alt="Close up of solar panels" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);" onerror="this.src='https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&q=80&w=1000'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Offset Explanation -->
+    <section class="section section-bg-darker scroll-animate">
+      <div class="container">
+        <div class="text-center mb-12">
+          <h2>Long Term Energy Savings</h2>
+          <p class="text-secondary mb-8" style="max-width: 600px; margin: var(--space-4) auto 0;">Solar isn't just an ecological choice; it's a fixed-cost investment that eliminates unpredictable utility rate hikes.</p>
+        </div>
+        
+        <div class="grid grid-cols-3">
+           <!-- Card 1 -->
+           <div class="card">
+             <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg></div>
+             <h3>Immediate Offset</h3>
+             <p class="text-secondary mt-2">Generate your own electricity during peak daylight hours, drastically reducing your utility consumption immediately.</p>
+           </div>
+           <!-- Card 2 -->
+           <div class="card">
+             <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></div>
+             <h3>Net Metering</h3>
+             <p class="text-secondary mt-2">Send excess energy back to the grid for credits, offsetting the energy you pull at night (where supported by local utility).</p>
+           </div>
+           <!-- Card 3 -->
+           <div class="card">
+             <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div>
+             <h3>Price Lock</h3>
+             <p class="text-secondary mt-2">Lock in your energy cost while utility rates continue to historically rise, ensuring compounded savings decades down the line.</p>
+           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sunroof Estimator Section -->
+    <section id="estimator-section" class="section scroll-animate">
+      <div class="container text-center">
+        <h2 class="mb-8">Discover Your Solar Potential</h2>
+        <div style="background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.08); border-radius: var(--radius-lg); padding: var(--space-8); max-width: 1100px; margin: 0 auto;">
+          <h3 class="mb-4">Enter your address to generate an estimate</h3>
+          <p class="text-secondary mb-6">We map your roof's shape and local sun exposure (Powered by Project Sunroof methodology).</p>
+          <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap;">
+            <input id="solar-address" type="text" class="form-control" placeholder="123 Example St, City, State" style="max-width: 400px; padding: 1rem;">
+            <button id="solar-analyze-btn" class="btn btn-primary">Analyze Roof</button>
+          </div>
+          
+          <div id="solar-results" class="mt-8" style="display: none; text-align: left; background: rgba(255,255,255,0.03); padding: var(--space-6); border-radius: var(--radius-lg); border: 1px solid rgba(255,255,255,0.1);">
+            <!-- Populated via Javascript -->
+          </div>
+
+          <div class="mt-8 text-secondary border-l-accent" style="font-size: 0.875rem; text-align: left; background: rgba(224, 102, 55, 0.05); border-radius: 0 var(--radius-md) var(--radius-md) 0; padding-top: var(--space-2); padding-bottom: var(--space-2);">
+            <strong class="text-accent" style="display: block; margin-bottom: 4px;">NOTE ON ACCURACY</strong>
+            *Analysis includes tracking historical weather patterns, multi-angle roof orientation, and shading from nearby objects.
+          </div>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+
+  <sisu-footer></sisu-footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/geotiff"></script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDuwcJbp4RsTBBAVT8i6likH18zLQPpkmE&callback=initMap"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Energy Storage | Sisu Home</title>
+  <meta name="description" content="Gain true independence from the grid. Home battery solutions for backup power and energy control by Sisu Home.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <sisu-header></sisu-header>
+
+  <main style="padding-top: var(--space-16);">
+    <!-- Header -->
+    <section class="section scroll-animate" style="padding-top: var(--space-8);">
+      <div class="container text-center">
+        <h1 class="mb-6">Unyielding Power. <br><span class="text-primary">Total Independence.</span></h1>
+        <p class="text-secondary" style="font-size: 1.25rem; max-width: 700px; margin: 0 auto; margin-bottom: var(--space-8);">
+          Store excess solar energy during the day to use it dynamically at night or instantaneously during utility grid failures.
+        </p>
+        <button class="btn btn-primary" onclick="openConsultModal()">Explore Battery Options</button>
+      </div>
+    </section>
+
+    <!-- Content Grid -->
+    <section class="section section-bg-darker scroll-animate">
+      <div class="container">
+        <div class="grid grid-cols-2" style="gap: var(--space-12); align-items: center;">
+          <div style="order: 2;">
+            <h2 class="mb-4">Seamless Backup Power</h2>
+            <p class="text-secondary mb-6">When the grid fails, your home doesn't notice. Intelligent transfer switches isolate your house in milliseconds, powering essential loads directly from your stored energy reserves.</p>
+            <ul style="list-style: none; padding: 0;">
+              <li class="mb-3 flex" style="align-items: center; gap: var(--space-2); color: var(--text-secondary);">
+                <span class="text-accent">✓</span> Keep critical appliances running
+              </li>
+              <li class="mb-3 flex" style="align-items: center; gap: var(--space-2); color: var(--text-secondary);">
+                <span class="text-accent">✓</span> Immediate shift (no manual switching)
+              </li>
+              <li class="mb-3 flex" style="align-items: center; gap: var(--space-2); color: var(--text-secondary);">
+                <span class="text-accent">✓</span> Recharge during the day via solar
+              </li>
+            </ul>
+          </div>
+          <div style="order: 1;">
+             <img src="https://s.yimg.com/ny/api/res/1.2/CSC9pI4ksiUajZ_DUv8rWg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD03NzY-/https://s.yimg.com/os/creatr-uploaded-images/2021-05/aa6bf1f0-bed3-11eb-bdbf-037a08a632fc" alt="Home battery system" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Independence Section -->
+    <section class="section scroll-animate">
+      <div class="container text-center" style="max-width: 800px;">
+         <h2 class="mb-6">The Final Step to Control</h2>
+         <div class="border-l-accent" style="text-align: left; background: rgba(224, 102, 55, 0.05); padding: var(--space-4); border-radius: 0 var(--radius-lg) var(--radius-lg) 0; margin-bottom: var(--space-8);">
+           <strong class="text-accent" style="display: block; text-transform: uppercase; font-size: 0.875rem; margin-bottom: var(--space-2);">Battery Performance Specs</strong>
+           <p class="text-secondary text-lg" style="margin: 0;">13.5 kWh usable energy per unit. Sustained power for 24+ hours for essential loads during grid outages, ensuring total resilience when you need it most.</p>
+         </div>
+         <button class="btn btn-secondary" onclick="openConsultModal()">Schedule Your Consultation</button>
+      </div>
+    </section>
+
+  </main>
+
+  <sisu-footer></sisu-footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

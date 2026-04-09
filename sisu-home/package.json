@@ -1,0 +1,9 @@
+{
+  "name": "sisu-home",
+  "version": "1.0.0",
+  "description": "Sisu Home Solar Platform",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module"
+}
